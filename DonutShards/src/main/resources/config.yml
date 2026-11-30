@@ -1,0 +1,88 @@
+# ---------------------------------------------------------------
+# Shards: players standing in a WorldGuard region with the flag
+#   /rg flag <region> shards allow
+# earn shards.
+# ---------------------------------------------------------------
+shards:
+  interval-seconds: 60      # 1 shard every 60 s inside the region
+  amount: 1
+  actionbar: true
+
+spawners:
+  max-stack: 1000           # max spawners stacked in one block
+  max-stored-items: 100000  # max items stored in a single spawner
+  drop-all-ground-stacks: 20 # "Drop all": when inventory is full, drop at most this many stacks on the ground
+
+  # price = shards, interval = seconds, drops = per ONE spawner per interval
+  # sell = money per item (needs Vault + an economy plugin)
+  types:
+    pig:
+      name: "Pig"
+      entity: PIG
+      price: 250
+      interval: 50
+      drops:
+        PORKCHOP: {amount: 1, sell: 5.0}
+    cow:
+      name: "Cow"
+      entity: COW
+      price: 300
+      interval: 50
+      drops:
+        BEEF: {amount: 1, sell: 6.0}
+        LEATHER: {amount: 1, sell: 4.0}
+    zombie:
+      name: "Zombie"
+      entity: ZOMBIE
+      price: 350
+      interval: 50
+      drops:
+        ROTTEN_FLESH: {amount: 2, sell: 2.0}
+    skeleton:
+      name: "Skeleton"
+      entity: SKELETON
+      price: 400
+      interval: 50
+      drops:
+        BONE: {amount: 1, sell: 5.0}
+        ARROW: {amount: 2, sell: 3.0}
+    spider:
+      name: "Spider"
+      entity: SPIDER
+      price: 500
+      interval: 50
+      drops:
+        STRING: {amount: 1, sell: 5.0}
+        SPIDER_EYE: {amount: 1, sell: 6.0}
+    creeper:
+      name: "Creeper"
+      entity: CREEPER
+      price: 600
+      interval: 50
+      drops:
+        GUNPOWDER: {amount: 2, sell: 8.0}
+    blaze:
+      name: "Blaze"
+      entity: BLAZE
+      price: 750
+      interval: 50
+      drops:
+        BLAZE_ROD: {amount: 1, sell: 20.0}
+    iron_golem:
+      name: "Iron Golem"
+      entity: IRON_GOLEM
+      price: 900
+      interval: 50
+      drops:
+        IRON_INGOT: {amount: 2, sell: 15.0}
+        POPPY: {amount: 1, sell: 2.0}
+    enderman:
+      name: "Enderman"
+      entity: ENDERMAN
+      price: 1000
+      interval: 50
+      drops:
+        ENDER_PEARL: {amount: 1, sell: 30.0}
+
+messages:
+  prefix: "&b&lShards &8» &7"

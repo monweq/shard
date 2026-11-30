@@ -1,0 +1,19 @@
+name: DonutShards
+version: '${project.version}'
+main: dev.donutshards.DonutShards
+api-version: '26.1'
+description: DonutSMP style shards, /shardshop and stackable spawners
+depend: [WorldGuard]
+softdepend: [Vault]
+commands:
+  shard:
+    description: Show your shards
+    aliases: [shards]
+    usage: /shard
+  shardshop:
+    description: Open the shard shop
+    usage: /shardshop
+permissions:
+  donutshards.admin:
+    description: Manage shards, reload, and access other players' spawners
+    default: op
